@@ -34,9 +34,7 @@ Technology has developed well enough currently to implement the idea, which aros
 
 **CURRENT**
 
-Currently the idea is used in a white paper, written to raise capital for _Africahead_. In the white paper _intequity_ has a different meaning because _ipparts_ and _intequity_ are not used in the same sense as in the first file uploaded during 2009. The white paper can be read at: https://www.africahead.co.za/Africahead/RaisingCapital_files/AFRICAHEAD%20WHITE%20PAPER6.pdf
-
-More about the proposal to raise capital for _Africahead_ can be found at: https://www.africahead.co.za/Africahead/RaisingCapital.html
+Currently the idea is used in a white paper, written to raise capital for _Africahead_. In the white paper _intequity_ has a different meaning because _ipparts_ and _intequity_ are not used in the same sense as in the first file uploaded during 2009. The white paper can be found at: https://www.africahead.co.za/Africahead/RaisingCapital.html
 
 **REQUIRED KNOWLEDGE**
 
