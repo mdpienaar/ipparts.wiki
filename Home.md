@@ -26,7 +26,8 @@ Brand assets like goodwill is dependent on good ideas, which are dependent on go
 
 The idea originated with the word _intequity_ during 2009, whilst doing academic research about Accounting (Imparting) of Ideas. I then uploaded the following file to the Internet, explaining the concept. Currently I use the word _intequity_ in a different way; don't be confused with the meanings. The word _intequity_ is still developing.
 
-[Ipparts explained](https://www.africahead.co.za/Africahead/ICrM/Entries/2012/3/4_2._Links_to_relevant_documents_files/Intequity.html)
+[Ipparts explained]
+(https://africahead.co.za/Africahead/ICrM/ICrM_files/Intequity.html)
 
 When I uploaded the file at the link above I used the word _iedele_ (intellektuele-eiendom-dele), a new Afrikaans word, which if directly translated, is _ipparts_ (intellectual-property-parts) in English. _Ipparts_ is a descriptive word for cryptocurrency tokens in the sense of this idea.
 
